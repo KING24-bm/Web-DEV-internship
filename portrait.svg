@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 500" role="img" aria-labelledby="title desc">
+  <title id="title">Alex Morgan</title>
+  <desc id="desc">Friendly illustrated portrait with a green shirt</desc>
+  <rect width="500" height="500" rx="250" fill="#e2eccf"/>
+  <circle cx="250" cy="235" r="151" fill="#263e38"/>
+  <path d="M92 500c13-107 74-162 158-162s145 55 158 162" fill="#789951"/>
+  <path d="M155 225c0-87 40-135 101-135 70 0 105 53 99 137l-12 75c-10 53-51 87-91 87-47 0-84-37-94-91z" fill="#b87855"/>
+  <path d="M151 217c-5-79 22-143 89-154 23-38 91-25 119 6 36 39 36 88 20 123l-23-44-22 8c-36-29-93-39-148-15l-18 76z" fill="#263e38"/>
+  <path d="M196 247c12-10 28-10 40 0m31 0c12-10 28-10 40 0" fill="none" stroke="#382c28" stroke-width="8" stroke-linecap="round"/>
+  <path d="M236 303c12 12 35 12 48 0" fill="none" stroke="#754139" stroke-width="7" stroke-linecap="round"/>
+  <circle cx="183" cy="281" r="8" fill="#d78a72" opacity=".65"/>
+  <circle cx="319" cy="281" r="8" fill="#d78a72" opacity=".65"/>
+</svg>
