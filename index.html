@@ -3,13 +3,14 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="A personal learning portfolio made while practising HTML and CSS.">
+  <meta name="description" content="A personal learning portfolio made while practising HTML, CSS, and JavaScript.">
   <meta name="theme-color" content="#f7f8f3">
   <title>My Web Notebook — A learning portfolio</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
 </head>
 <body>
   <header class="site-header">
@@ -20,8 +21,10 @@
       <nav aria-label="Main navigation">
         <a href="#about">About</a>
         <a href="#learning">What I'm learning</a>
+        <a href="#javascript">JavaScript</a>
         <a href="#projects">Projects</a>
-        <a class="button button-small" href="#contact">Say hello</a>
+        <a class="button button-small nav-contact" href="#contact">Say hello</a>
+        <button class="button button-small" id="theme-toggle" type="button" aria-pressed="false">Dark mode</button>
       </nav>
     </div>
   </header>
@@ -77,10 +80,23 @@
       </div>
     </section>
 
+    <section class="page-section javascript-section" id="javascript" aria-labelledby="javascript-title">
+      <div class="wrap learning-layout">
+        <div class="section-heading">
+          <p class="eyebrow">03 / A little JavaScript</p>
+          <h2 id="javascript-title">JavaScript helps a page respond.</h2>
+        </div>
+        <div class="learning-copy">
+          <p>JavaScript adds actions to a web page. A variable is a named place to keep a value, such as whether dark mode is on. A function is a named set of steps that can be reused when a button is clicked or the page changes. An event is something that happens in the browser, like clicking, typing, submitting a form, or scrolling. JavaScript can listen for an event and run a function in response. In this portfolio, the theme button reacts to a click, the form to a submission, and the back-to-top button to scrolling. These ideas let a page respond to what people do.</p>
+          <a class="text-link" href="https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Scripting" target="_blank" rel="noreferrer">Read MDN's JavaScript first steps guide <span aria-hidden="true">↗</span></a>
+        </div>
+      </div>
+    </section>
+
     <section class="page-section" id="skills" aria-labelledby="skills-title">
       <div class="wrap skills-layout">
         <div class="section-heading">
-          <p class="eyebrow">03 / Things I'm practising</p>
+          <p class="eyebrow">04 / Things I'm practising</p>
           <h2 id="skills-title">Small steps, useful skills.</h2>
         </div>
         <ul class="skills-list">
@@ -96,7 +112,7 @@
       <div class="wrap">
         <div class="section-heading projects-heading">
           <div>
-            <p class="eyebrow">04 / Practice projects</p>
+            <p class="eyebrow">05 / Practice projects</p>
             <h2 id="projects-title">Ideas I'd like to bring to life.</h2>
           </div>
           <p class="heading-intro">These are practice concepts to show the kinds of pages I'm learning to make.</p>
@@ -127,17 +143,18 @@
     <section class="page-section contact-section" id="contact" aria-labelledby="contact-title">
       <div class="wrap contact-layout">
         <div>
-          <p class="eyebrow">05 / Your turn</p>
+          <p class="eyebrow">06 / Your turn</p>
           <h2 id="contact-title">Have an idea? Say hello.</h2>
           <p class="heading-intro">I made a small message form as another chance to practise labels and input fields.</p>
         </div>
-        <form action="mailto:your-email@example.com" method="post" enctype="text/plain">
+        <form id="contact-form" action="mailto:your-email@example.com" method="post" enctype="text/plain">
           <label for="name">Your name
             <input id="name" name="name" type="text" autocomplete="name" required>
           </label>
           <label for="email">Your email
-            <input id="email" name="email" type="email" autocomplete="email" required>
+            <input id="email" name="email" type="email" autocomplete="email" aria-describedby="email-error" required>
           </label>
+          <p id="email-error" class="form-error" aria-live="polite"></p>
           <label for="message">Your message
             <textarea id="message" name="message" rows="4" required></textarea>
           </label>
@@ -150,9 +167,12 @@
 
   <footer class="site-footer">
     <div class="wrap footer-inner">
-      <p>Made by me, while learning HTML &amp; CSS.</p>
+      <p>Made by me, while learning HTML, CSS &amp; JavaScript.</p>
       <a href="#home">Back to the top ↑</a>
     </div>
   </footer>
+  <button class="button back-to-top" id="back-to-top" type="button" aria-label="Back to top" hidden>
+    <span aria-hidden="true">↑</span>
+  </button>
 </body>
 </html>
